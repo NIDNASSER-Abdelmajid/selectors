@@ -1,0 +1,3 @@
+{
+  "selector": "a#thumbnail, a#video-title, #items a[href^='/watch'], #contents a[href^='/watch']"
+}
